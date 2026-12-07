@@ -542,7 +542,7 @@ window.CATEGORIAS = [
         id: "tinto-de-nina",
         nombre: "Tinto de Nina (Tinto de Verano)",
         descripcion: "Vino tinto con refresco de limón, burbujeante y bien frío. Lata de 250 ml. Contiene alcohol (vino tinto): venta solo a mayores de 18 años.",
-        precio: 55, precioEvento: 50, volumen: 250,
+        precio: 65, precioEvento: 60, volumen: 250,
         foto: "img/productos/tinto-de-nina.jpg",
         etiqueta: "Nuevo · +18",
       },
