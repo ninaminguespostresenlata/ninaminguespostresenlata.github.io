@@ -539,6 +539,14 @@ window.CATEGORIAS = [
         foto: "img/productos/latte-moca.jpg",
       },
       {
+        id: "tinto-de-nina",
+        nombre: "Tinto de Nina (Tinto de Verano)",
+        descripcion: "Vino tinto con refresco de limón, burbujeante y bien frío. Lata de 250 ml. Contiene alcohol (vino tinto): venta solo a mayores de 18 años.",
+        precio: 55, precioEvento: 50, volumen: 250,
+        foto: "img/productos/tinto-de-nina.jpg",
+        etiqueta: "Nuevo · +18",
+      },
+      {
         id: "te-negro",
         nombre: "Té Negro con Limón Helado",
         descripcion: "Té negro frío con un toque de limón.",
