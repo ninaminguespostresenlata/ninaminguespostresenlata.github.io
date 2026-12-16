@@ -457,6 +457,15 @@ window.CATEGORIAS = [
         etiqueta: "Más vendido",
       },
       {
+        id: "pay-nina",
+        nombre: "Pay Nina Míngues",
+        descripcion: "Clásico pay de queso con base de galleta María y chantilly de vainilla.",
+        precio: 95, precioEvento: 90, peso: 200,
+        foto: "img/productos/pay-nina.jpg",
+        etiqueta: "Agotado",
+        agotado: true,
+      },
+      {
         id: "carlota-cafe",
         nombre: "Carlota de Café",
         descripcion: "Capas de Galleta María, Crema de Café & Queso Crema.",
