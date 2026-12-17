@@ -308,7 +308,8 @@ window.CATEGORIAS = [
         precio: 85, precioEvento: 80,
         alergenos: ["Contiene alcohol"],
         foto: "img/productos/rompope-canela.jpg",
-        etiqueta: "Nuevo",
+        etiqueta: "Agotado",
+        agotado: true,
       },
       {
         id: "red-velvet",
