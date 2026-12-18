@@ -54,7 +54,7 @@ window.NEGOCIO = {
   aviso: {
     etiqueta: "Ya disponible",
     titulo: "Menú Navideño 🎄",
-    texto: "Llegó la Navidad en lata: Pingüi-latas, Rompope & Canela, Red Velvet y Galletas de Canela & Azúcar. Perfectos para regalar, posadas e intercambios. ¡Aparta tu pedido! 🎁",
+    texto: "Llegó la Navidad en lata: Pingüi-latas, Rompope & Canela, Red Velvet y Galletas de Canela & Azúcar. Perfectos para regalar, posadas e intercambios. ¡Aparta tu pedido! 🎁 Último día de entrega: 24 de diciembre, de 9 a 11 de la mañana.",
     boton: "Ver menú navideño",
     enlace: "#navidad",
   },
