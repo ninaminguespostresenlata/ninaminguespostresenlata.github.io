@@ -131,7 +131,7 @@ window.NEGOCIO = {
   // Fechas sin entregas (formato año-mes-día). El calendario no deja pedir en esos días.
   // Cuando pasen, se pueden borrar. Para agregar otras, copia una línea.
   fechasBloqueadas: [
-    { desde: "2026-12-24", hasta: "2026-12-25", motivo: "Navidad: sin pedidos nuevos" },
+    { desde: "2026-12-23", hasta: "2026-12-25", motivo: "Navidad: sin pedidos nuevos" },
     { desde: "2026-12-31", hasta: "2027-01-01", motivo: "Año Nuevo: sin pedidos nuevos" },
   ],
 
