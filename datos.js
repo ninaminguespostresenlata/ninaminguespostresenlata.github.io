@@ -234,6 +234,11 @@ window.NEGOCIO = {
   // el botón "Deja tu opinión"; para publicarlas, copia un bloque y pega aquí sus datos.
   testimonios: [
     {
+      texto: "¡¡¡Delicioso!!! Un sabor que no puedes parar de comer.",
+      nombre: "Norma Gtz",
+      producto: "Doble Chocolate (Estilo Matilda)",
+    },
+    {
       texto: "Sí lo probamos, muy rico. La verdad, sí nos gustó.",
       nombre: "Yani",
       producto: "Ferrero & Nutella",
