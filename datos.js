@@ -236,7 +236,7 @@ window.NEGOCIO = {
     {
       texto: "¡¡¡Delicioso!!! Un sabor que no puedes parar de comer.",
       nombre: "Norma Gtz",
-      producto: "Doble Chocolate (Estilo Matilda)",
+      producto: "Chocolate Fudge (Estilo Matilda)",
     },
     {
       texto: "Sí lo probamos, muy rico. La verdad, sí nos gustó.",
@@ -270,7 +270,7 @@ window.NEGOCIO = {
     {
       texto: "¡Delicioso! En serio, todo súper delicioso.",
       nombre: "Mónica",
-      producto: "Doble Chocolate",
+      producto: "Chocolate Fudge (Estilo Matilda)",
     },
     {
       texto: "Muy ricos, los recomendaría sin duda alguna.",
@@ -427,8 +427,8 @@ window.CATEGORIAS = [
       },
       {
         id: "doble-chocolate",
-        nombre: "Doble Chocolate (Estilo Matilda)",
-        descripcion: "Bizcocho de Chocolate Húmedo con Ganache de Chocolate semiamargo.",
+        nombre: "Chocolate Fudge (Estilo Matilda)",
+        descripcion: "Bizcocho de Chocolate Húmedo con Frosting Fudge de Chocolate semiamargo.",
         precio: 85, precioEvento: 80, peso: 201,
         foto: "img/productos/doble-chocolate.jpg",
         etiqueta: "Nuevo",
