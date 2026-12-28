@@ -615,11 +615,11 @@ window.CATEGORIAS = [
 
 /* ============================================================
  * CAMBIO AUTOMÁTICO DEL 2 DE ENERO DE 2027
- * Desde el sábado 2 de enero (hora de Colima) se quita el menú
+ * Desde el sábado 2 de enero a las 10 am (hora de Colima) se quita el menú
  * navideño y aparecen los Postres de Temporada de enero.
  * ============================================================ */
 (function () {
-  if (new Date() < new Date("2027-01-02T00:00:00-06:00")) return;
+  if (new Date() < new Date("2027-01-02T10:00:00-06:00")) return;
   const N = window.NEGOCIO;
   const C = window.CATEGORIAS;
   const temporada = {
