@@ -612,3 +612,65 @@ window.CATEGORIAS = [
     ],
   },
 ];
+
+/* ============================================================
+ * CAMBIO AUTOMÁTICO DEL 2 DE ENERO DE 2027
+ * Desde el sábado 2 de enero (hora de Colima) se quita el menú
+ * navideño y aparecen los Postres de Temporada de enero.
+ * ============================================================ */
+(function () {
+  if (new Date() < new Date("2027-01-02T00:00:00-06:00")) return;
+  const N = window.NEGOCIO;
+  const C = window.CATEGORIAS;
+  const temporada = {
+    nombre: "Postres de Temporada",
+    productos: [
+      {
+        id: "matcha-ganache",
+        nombre: "Matcha & Ganache de Chocolate",
+        descripcion: "Bizcocho de Vainilla con Matcha & Ganache de Chocolate semiamargo.",
+        precio: 90, precioEvento: 85,
+        foto: "img/productos/matcha-ganache.jpg",
+        etiqueta: "Nuevo",
+      },
+      {
+        id: "carlota-chai",
+        nombre: "Carlota de Queso Crema & Chai",
+        descripcion: "Capas de Galleta María con Crema de Queso Crema & Especias de Chai.",
+        precio: 90, precioEvento: 85,
+        foto: "img/productos/carlota-chai.jpg",
+        etiqueta: "Nuevo",
+      },
+      {
+        id: "arroz-con-leche",
+        nombre: "Arroz con Leche & Canela",
+        descripcion: "Arroz con Leche cremosito con Capas de Canela.",
+        precio: 75, precioEvento: 70,
+        foto: "img/productos/arroz-con-leche.jpg",
+        etiqueta: "Nuevo",
+      },
+    ],
+  };
+  // Quitar Navidad y la Temporada anterior; poner la nueva al principio.
+  const resto = C.filter(c => c.nombre !== "Navidad" && c.nombre !== "Temporada");
+  C.length = 0;
+  C.push(temporada, ...resto);
+
+  N.aviso = {
+    etiqueta: "Nuevo",
+    titulo: "Postres de Temporada ✨",
+    texto: "Llegaron los sabores de enero: Matcha & Ganache de Chocolate, Carlota de Queso Crema & Chai y Arroz con Leche & Canela. ¡Pide los tuyos!",
+    boton: "Ver postres de temporada",
+    enlace: "#postres-de-temporada",
+  };
+
+  // Test: cambiar sabores que ya no están por los nuevos.
+  const choc = N.test.opciones[0].opciones;
+  N.test.opciones[0].opciones = choc
+    .filter(o => o.resultado !== "chocolate-abuelita" && o.resultado !== "chocolate-bombon")
+    .concat([{ texto: "Con matcha, algo diferente", resultado: "matcha-ganache" }]);
+  N.test.opciones[2].opciones.push(
+    { texto: "Con especias de chai", resultado: "carlota-chai" },
+    { texto: "Arroz con leche, como el de casa", resultado: "arroz-con-leche" }
+  );
+})();
