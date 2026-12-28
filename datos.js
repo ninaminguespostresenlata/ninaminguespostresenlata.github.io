@@ -331,7 +331,7 @@ window.CATEGORIAS = [
         descripcion: "Las típicas galletitas crujientes de canela y azúcar, perfectas para esta temporada navideña. No necesitan refrigeración: ideales para regalar.",
         precio: 60, precioEvento: 55, peso: 100,
         alergenos: ["Puede contener nuez"],
-        foto: "img/productos/galletas-canela-azucar.jpg",
+        foto: "img/productos/galletas-canela-azucar.jpg?v=2",
         etiqueta: "Nuevo",
       },
       {
