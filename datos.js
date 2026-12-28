@@ -614,6 +614,27 @@ window.CATEGORIAS = [
 ];
 
 /* ============================================================
+ * CAMBIO AUTOMÁTICO DEL 31 DE DICIEMBRE DE 2026
+ * Desde el jueves 31 de diciembre a las 9 am (hora de Colima) se quita el menú
+ * navideño y el Chocolate Abuelita. El aviso dice que regresamos el 2.
+ * ============================================================ */
+(function () {
+  if (new Date() < new Date("2026-12-31T09:00:00-06:00")) return;
+  const N = window.NEGOCIO;
+  const C = window.CATEGORIAS;
+  const resto = C.filter(c => c.nombre !== "Navidad" && c.nombre !== "Temporada");
+  C.length = 0;
+  C.push(...resto);
+  N.aviso = {
+    etiqueta: "Muy pronto",
+    titulo: "Postres de Temporada ✨",
+    texto: "Gracias por un diciembre tan dulce 🤍 Descansamos del 30 de diciembre al 1 de enero y regresamos el sábado 2 de enero con sabores nuevos. ¡Ya puedes apartar tu pedido!",
+  };
+  N.test.opciones[0].opciones = N.test.opciones[0].opciones
+    .filter(o => o.resultado !== "chocolate-abuelita" && o.resultado !== "chocolate-bombon");
+})();
+
+/* ============================================================
  * CAMBIO AUTOMÁTICO DEL 2 DE ENERO DE 2027
  * Desde el sábado 2 de enero a las 10 am (hora de Colima) se quita el menú
  * navideño y aparecen los Postres de Temporada de enero.
