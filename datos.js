@@ -622,9 +622,18 @@ window.CATEGORIAS = [
   if (new Date() < new Date("2026-12-31T09:00:00-06:00")) return;
   const N = window.NEGOCIO;
   const C = window.CATEGORIAS;
+  // Las Galletas de Canela & Azúcar se quedan (pasan a Latas Especiales);
+  // cajitas, bolsitas y etiquetas navideñas se van con el resto de Navidad.
+  const nav = C.find(c => c.nombre === "Navidad");
+  const galletas = nav && nav.productos.find(p => p.id === "galletas-canela-azucar");
   const resto = C.filter(c => c.nombre !== "Navidad" && c.nombre !== "Temporada");
   C.length = 0;
   C.push(...resto);
+  const especiales = C.find(c => c.nombre === "Latas Especiales");
+  if (galletas && especiales) {
+    galletas.descripcion = "Las típicas galletitas crujientes de canela y azúcar. No necesitan refrigeración: ideales para regalar.";
+    especiales.productos.push(galletas);
+  }
   N.aviso = {
     etiqueta: "Muy pronto",
     titulo: "Postres de Temporada ✨",
